@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FactFlow - Random Facts Generator</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="header">
+        <div class="logo">
+          <div class="logo-icon">💡</div>
+          <h1>FactFlow</h1>
+        </div>
+        <div class="subtitle">Discover amazing facts about our world</div>
+      </div>
+      
+      <div class="fact-container">
+        <div class="fact-icon">🎯</div>
+        <p id="fact-text" class="fact-text">Loading your first amazing fact...</p>
+      </div>
+      
+      <div class="controls">
+        <button id="fact-btn" class="fact-button" onclick="getFact()">
+          <span class="button-text">Get New Fact</span>
+          <div class="button-icon">✨</div>
+        </button>
+        <div class="fact-counter">
+          <span>Facts discovered: <span id="counter">0</span></span>
+        </div>
+      </div>
+    </div>
+    
+    <div class="floating-elements">
+      <div class="float-element">💫</div>
+      <div class="float-element">🌟</div>
+      <div class="float-element">✨</div>
+      <div class="float-element">🎈</div>
+      <div class="float-element">🎯</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
