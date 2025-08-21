@@ -248,7 +248,7 @@ h1 {
 }
 
 .float-element:nth-child(2) {
-  top: 60%;
+  top: 70%;
   right: 15%;
   animation-delay: 4s;
 }
@@ -309,4 +309,5 @@ h1 {
     font-size: 1rem;
     min-width: 160px;
   }
+
 }
