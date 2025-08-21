@@ -268,7 +268,7 @@ h1 {
 .float-element:nth-child(5) {
   bottom: 20%;
   right: 10%;
-  animation-delay: 16s;
+  animation-delay: 15s;
 }
 
 @keyframes float {
@@ -311,3 +311,4 @@ h1 {
   }
 
 }
+
